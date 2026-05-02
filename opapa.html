@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fasonet Mali VPN</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+color:white;
+overflow-x:hidden;
+position:relative;
+background:#000;
+}
+
+/* IMAGE ARRIÈRE-PLAN */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:
+linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+url('./fond.jpg');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+text-align:center;
+padding:20px;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#38bdf8;
+text-shadow:0 0 20px #38bdf8;
+}
+
+/* HERO */
+.hero{
+padding:40px 20px;
+text-align:center;
+}
+
+.hero img{
+width:90%;
+max-width:450px;
+border-radius:25px;
+box-shadow:0 0 25px rgba(56,189,248,0.8);
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:38px;
+margin-bottom:10px;
+color:#38bdf8;
+text-shadow:0 0 15px #38bdf8;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.9;
+}
+
+/* PLANS */
+.plans{
+display:grid;
+gap:20px;
+padding:20px;
+}
+
+/* CARD */
+.card{
+background:rgba(15,23,42,0.88);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+font-size:28px;
+}
+
+.price{
+font-size:30px;
+font-weight:800;
+color:#38bdf8;
+margin:15px 0;
+}
+
+/* BOUTON */
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:14px 28px;
+background:linear-gradient(45deg,#0ea5e9,#38bdf8);
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+box-shadow:0 0 20px rgba(56,189,248,0.5);
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* WHATSAPP */
+.float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:16px;
+border-radius:50%;
+color:white;
+text-decoration:none;
+font-size:24px;
+box-shadow:0 0 20px rgba(37,211,102,0.8);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+font-size:14px;
+opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">🔑 FASO NET MALI VPN</div>
+</nav>
+
+<section class="hero">
+
+<img src="./fond.jpg" alt="Fasonet Mali VPN">
+
+<h1>Connexion Illimitée 🚀</h1>
+
+<p>
+Rapide • Stable • Sécurisée • 24H/24
+</p>
+
+</section>
+
+<section class="plans">
+
+<div class="card">
+<h2>🔥 1 Mois</h2>
+<div class="price">4000F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 1 mois">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>⚡ 25 Jours</h2>
+<div class="price">3000F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 25 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 20 Jours</h2>
+<div class="price">2500F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 20 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 15 Jours</h2>
+<div class="price">2000F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 15 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>🚀 7 Jours</h2>
+<div class="price">1000F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 7 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 6 Jours</h2>
+<div class="price">900F</div>
+<a class="btn" href="https://wa.me/22396356534?text=Je veux 6 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 5 Jours</h2>
+<div class="price">800F</div>
+<a class="btn" href="https://wa.me/96356534?text=Je veux 5 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 4 Jours</h2>
+<div class="price">600F</div>
+<a class="btn" href="https://wa.me/96356534?text=Je veux 4 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>💎 3 Jours</h2>
+<div class="price">500F</div>
+<a class="btn" href="https://wa.me/96356534?text=Je veux 3 jours">
+Acheter
+</a>
+</div>
+
+<div class="card">
+<h2>⏰ TEST gratuit</h2>
+<div class="price">graduit</div>
+<a class="btn" href="https://wa.me/96356534?text=Je veux tester">
+Acheter
+</a>
+</div>
+
+</section>
+
+<a class="float" href="https://wa.me/96356534">
+💬
+</a>
+
+  <p style="margin-top:10px;">
+    Pour ceux qui ne savent pas quelle application utiliser,
+    voici celle recommandée 👇
+  </p>
+
+  <h3 style="margin:15px 0; color:#38bdf8;">
+    HTTP Injector 🚀
+  </h3>
+
+  <p>Installez l'application pour activer votre VPN facilement</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.evozi.injector" target="_blank">
+    Télécharger sur Play Store 📥
+  </a>
+</section>
+
+  
+<footer>
+© 2026 Fasonet MALI VPN
